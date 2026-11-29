@@ -1,32 +1,16 @@
-# Courses I Did
+# Coursework and Practice
 
-This repository keeps the courses I have completed, the skills I worked on, and the certificates for them.
+A record of completed courses in programming, version control, Arduino interfacing and prompt engineering. Each course page has a short learning summary and a link to its completion record.
 
-I am using these courses to build skills for programming, electronics, and robotics. Each course folder includes a short explanation of why I took the course and where I can use what I learned.
+| Course notes | Provider | Skill |
+| --- | --- | --- |
+| [Python](Python/) | University of Michigan | Python fundamentals |
+| [Arduino Interfacing](Arduino-Interfacing/) | University of California | Microcontroller and hardware interfaces |
+| [Git & GitHub](Git-GitHub/) | Google | Version control and repository workflows |
+| [Prompt Engineering](Prompt-Engineering/) | Vanderbilt University | Writing and refining prompts |
 
-## Courses
+## Related project work
 
-| Course | Provider | Main skill | Certificate |
-|---|---|---|---|
-| [Prompt Engineering](Prompt-Engineering/) | Vanderbilt University | Writing clearer prompts and working with AI tools | [Open certificate PDF](https://raw.githubusercontent.com/surajrawatdavstudent-creator/Cources-I-did/main/Prompt-Engineering/Prompt-Engineering-Certificate.pdf) |
-| [Python](Python/) | University of Michigan | Python programming | [Open certificate PDF](https://raw.githubusercontent.com/surajrawatdavstudent-creator/Cources-I-did/main/Python/Python-Certificate.pdf) |
-| [Arduino Interfacing](Arduino-Interfacing/) | University of California | Arduino and hardware interfacing | [Open certificate PDF](https://raw.githubusercontent.com/surajrawatdavstudent-creator/Cources-I-did/main/Arduino-Interfacing/Arduino-Interfacing-Certificate.pdf) |
-| [Git & GitHub](Git-GitHub/) | Google | Git and version control | [Open certificate PDF](https://raw.githubusercontent.com/surajrawatdavstudent-creator/Cources-I-did/main/Git-GitHub/Git-GitHub-Certificate.pdf) |
-
-## What each folder contains
-
-Each course folder has:
-- A README explaining the course, why I took it, what I learned, and how I use or plan to use those skills
-- The course certificate as a PDF
-
-## Why I keep this repository
-
-I want to keep my course records organised and explain how each course fits into my learning. The certificates show course completion; my projects show how I practise the skills.
-
-## Opening certificates
-
-The links above open the PDF files directly instead of using GitHub's file-preview page. Depending on your browser, a PDF may open in a tab or download first. If it downloads, open the downloaded PDF to view it.
-
-## Future updates
-
-I will add courses when I complete them and when they are useful to the skills I am building.
+- [QR Code Generator](https://github.com/surajrawatdavstudent-creator/QR-Code-Generator) takes terminal input, uses a Python package and writes an image file.
+- [DHT11 Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-DHT11-Temperature-Humidity-Monitor) combines an Arduino sketch, a digital sensor and serial output.
+- [Arduino Monitoring Dashboard](https://github.com/surajrawatdavstudent-creator/Info-Excel_dashboard) connects Arduino firmware with Python logging and Excel reporting.
